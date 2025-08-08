@@ -1,0 +1,6 @@
+Flask
+nltk
+numpy
+tensorflow
+gunicorn 
+scikit-learn
